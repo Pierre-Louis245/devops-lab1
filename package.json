@@ -1,0 +1,24 @@
+{
+  "name": "devops-lab1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pierre-Louis245/devops-lab1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pierre-Louis245/devops-lab1/issues"
+  },
+  "homepage": "https://github.com/Pierre-Louis245/devops-lab1#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
